@@ -9,9 +9,10 @@ import { getProduct, getRelatedProducts } from "@/lib/products";
 export async function generateMetadata({
   params,
 }: {
-  params: { slug: string };
+  params: Promise<{ slug: string }>;
 }): Promise<Metadata> {
-  const product = await getProduct(params.slug);
+  const { slug } = await params;
+  const product = await getProduct(slug);
 
   if (!product) {
     return {
@@ -40,8 +41,8 @@ export async function generateMetadata({
   };
 }
 
-const ProductPage = async ({ params }: { params: { slug: string } }) => {
-  const { slug } = params;
+const ProductPage = async ({ params }: { params: Promise<{ slug: string }> }) => {
+  const { slug } = await params;
   const product = await getProduct(slug);
   
   if (!product) {
@@ -52,7 +53,7 @@ const ProductPage = async ({ params }: { params: { slug: string } }) => {
             Product not found
           </h1>
           <p className="text-gray-600 mb-6">
-            The product you're looking for doesn't exist.
+            The product you&apos;re looking for doesn&apos;t exist.
           </p>
           <Link
             href="/"

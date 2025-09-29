@@ -50,7 +50,7 @@ export default function ProductListing() {
 
   // Filter and sort products
   const filteredProducts = useMemo(() => {
-    let filtered = products.filter((product) => {
+    const filtered = products.filter((product) => {
       // Search filter
       const matchesSearch =
         product.title.toLowerCase().includes(searchTerm.toLowerCase()) ||
@@ -165,7 +165,7 @@ export default function ProductListing() {
                 </svg>
               </div>
               <h3 className="text-xl font-semibold text-gray-900 mb-3">No products found</h3>
-              <p className="text-gray-500 mb-6">Try adjusting your search or filter criteria to find what you're looking for.</p>
+              <p className="text-gray-500 mb-6">Try adjusting your search or filter criteria to find what you&apos;re looking for.</p>
               <button
                 onClick={() => {
                   setSearchTerm('')
