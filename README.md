@@ -1,5 +1,7 @@
 # Product Catalog
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit%20Site-blue?style=for-the-badge)](https://product-catalog-test.vercel.app/)
+
 A modern, responsive product catalog built with Next.js 15, Sanity CMS, and Tailwind CSS. This application provides a complete e-commerce product browsing experience with advanced filtering, search, and product management capabilities.
 
 ## 🚀 Features

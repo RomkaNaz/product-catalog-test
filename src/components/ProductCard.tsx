@@ -19,7 +19,7 @@ export default function ProductCard({ product }: ProductCardProps) {
           src={imageUrl}
           alt={product.image.alt || product.title}
           fill
-          className="object-fill"
+          className="object-cover"
         />
         {!product.availability && (
           <div className="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center">
